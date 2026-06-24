@@ -1,0 +1,15 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local backup copies produced by the installers on the server
+*.bak
+*.sbmbak.*
+*.s2bak.*
+*.s3bak.*
+
+# Temp build artifacts
+_*.b64
+_*.blade.php
